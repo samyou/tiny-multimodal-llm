@@ -1,0 +1,16 @@
+[project]
+name = "tiny-multimodal-llm"
+version = "0.1.0"
+description = "Small multimodal language model for text + image"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "torch>=2.3.0",
+  "sentencepiece>=0.2.0",
+  "Pillow>=10.0.0",
+  "tqdm>=4.66.0",
+  "numpy>=1.26.0",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,55 @@
+A tiny robot walks through a clean workshop.
+A tiny robot looks at a glass window.
+A tiny robot learns from a blue backpack.
+A tiny robot draws a paper map.
+A tiny robot finds a quiet street.
+A tiny robot describes a small library.
+The small cat walks through a glass window.
+The small cat looks at a blue backpack.
+The small cat learns from a paper map.
+The small cat draws a bright garden.
+The small cat builds a quiet street.
+The small cat finds a small library.
+The small cat describes a wooden bridge.
+A quiet child looks at a blue backpack.
+A quiet child draws a bright garden.
+A quiet child finds a small library.
+A quiet child carries a clean workshop.
+An old painter walks through a blue backpack.
+An old painter looks at a paper map.
+An old painter learns from a bright garden.
+An old painter draws a quiet street.
+An old painter builds a small library.
+An old painter finds a wooden bridge.
+An old painter carries a glass window.
+A friendly dog walks through a blue backpack.
+A friendly dog looks at a paper map.
+A friendly dog learns from a bright garden.
+A friendly dog draws a quiet street.
+A friendly dog finds a wooden bridge.
+A friendly dog describes a clean workshop.
+The silver drone walks through a bright garden.
+The silver drone looks at a quiet street.
+The silver drone learns from a small library.
+The silver drone draws a wooden bridge.
+The silver drone builds a clean workshop.
+The silver drone finds a glass window.
+The silver drone describes a blue backpack.
+The silver drone carries a paper map.
+A young teacher walks through a paper map.
+A young teacher looks at a bright garden.
+A young teacher builds a wooden bridge.
+A young teacher finds a clean workshop.
+A young teacher describes a glass window.
+A young teacher carries a blue backpack.
+The curious fox walks through a paper map.
+The curious fox looks at a bright garden.
+The curious fox learns from a quiet street.
+The curious fox draws a small library.
+The curious fox finds a clean workshop.
+The curious fox describes a glass window.
+The curious fox carries a blue backpack.
+Describe the scene in one short sentence.
+Answer the question using simple words.
+Focus on color, shape, and position.
+Use one sentence and end with a period.
